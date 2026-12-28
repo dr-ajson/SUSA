@@ -354,3 +354,54 @@ datum,api_version,provider_id,provider_name,tillfallen,installda,utbildningar,ku
 2026-12-21,3.0.4,p.uoh.su,Stockholms universitet,4773,0,2321,2113,208,0,1330,2363,943,1989,197,0
 2026-12-21,3.0.4,p.uoh.umu,Umeå universitet,6621,10,3121,2921,163,37,1898,2577,1051,2728,795,0
 2026-12-21,3.0.4,p.uoh.uu,Uppsala universitet,4688,13,3043,2774,199,70,767,2166,464,1769,467,0
+2026-12-28,3.0.4,p.pu.e3.boras,Högskolan i Borås,2,0,1,0,1,0,1,0,0,0,0,0
+2026-12-28,3.0.4,p.pu.e3.linne,Linnéuniversitet,2,0,1,0,1,0,1,0,0,0,0,0
+2026-12-28,3.0.4,p.pu.e3.malmo,Malmö universitet,2,0,1,0,1,0,1,0,0,0,0,0
+2026-12-28,3.0.4,p.pu.e3.sodertorn,Södertörns högskola,1,0,1,0,1,0,0,0,0,0,0,0
+2026-12-28,3.0.4,p.pu.e3.umea,"Umeå universitet, Enheten för polisutbildning",2,0,1,0,1,0,1,0,0,0,0,0
+2026-12-28,3.0.4,p.uoh.bdh,Beckmans Designhögskola,3,0,3,0,3,0,0,0,0,0,0,0
+2026-12-28,3.0.4,p.uoh.bem,Brunnsviks Enskilda Musikhögskola BEMU,1,0,1,0,1,0,0,0,0,0,0,0
+2026-12-28,3.0.4,p.uoh.bth,Blekinge tekniska högskola,210,15,128,74,45,9,122,123,122,86,4,0
+2026-12-28,3.0.4,p.uoh.cth,Chalmers tekniska högskola,359,0,296,193,102,1,8,188,4,244,4,0
+2026-12-28,3.0.4,p.uoh.ehs,Enskilda Högskolan Stockholm,167,0,143,135,8,0,77,117,41,10,0,0
+2026-12-28,3.0.4,p.uoh.fhs,Försvarshögskolan,224,1,109,89,17,3,21,28,0,143,12,0
+2026-12-28,3.0.4,p.uoh.gih,Gymnastik- och idrottshögskolan,111,1,63,49,14,0,26,57,6,20,2,0
+2026-12-28,3.0.4,p.uoh.gks,Gammelkroppa skogsskola,1,0,1,0,1,0,0,0,0,0,0,0
+2026-12-28,3.0.4,p.uoh.gu,Göteborgs universitet,10547,459,2908,2540,229,139,2320,4843,1986,3795,1263,0
+2026-12-28,3.0.4,p.uoh.hb,Högskolan i Borås,413,0,198,120,74,4,239,220,116,111,13,0
+2026-12-28,3.0.4,p.uoh.hda,Högskolan Dalarna,6886,0,1402,1221,71,110,4692,4585,909,2024,83,0
+2026-12-28,3.0.4,p.uoh.hh,Högskolan i Halmstad,998,12,506,428,59,19,237,602,186,577,4,0
+2026-12-28,3.0.4,p.uoh.hhs,Handelshögskolan i Stockholm,203,0,129,120,4,5,0,191,18,188,0,0
+2026-12-28,3.0.4,p.uoh.hig,Högskolan i Gävle,1849,0,1001,922,75,4,1004,996,95,392,89,0
+2026-12-28,3.0.4,p.uoh.hj,Jönköping University,1216,41,351,178,173,0,581,383,579,451,120,0
+2026-12-28,3.0.4,p.uoh.hkr,Högskolan Kristianstad,956,0,458,391,67,0,712,650,496,193,49,0
+2026-12-28,3.0.4,p.uoh.hs,Högskolan i Skövde,1070,0,601,529,72,0,116,706,120,632,16,0
+2026-12-28,3.0.4,p.uoh.hv,Högskolan Väst,585,40,279,200,69,10,365,344,139,177,156,0
+2026-12-28,3.0.4,p.uoh.jth,Johannelunds teologiska högskola,127,0,56,38,18,0,64,87,0,0,0,0
+2026-12-28,3.0.4,p.uoh.kau,Karlstads universitet,2926,53,1781,1639,139,3,1066,1406,71,901,22,0
+2026-12-28,3.0.4,p.uoh.kf,Konstfack,17,0,15,3,12,0,0,1,0,8,3,0
+2026-12-28,3.0.4,p.uoh.ki,Karolinska institutet,551,0,220,163,56,1,219,246,33,101,12,0
+2026-12-28,3.0.4,p.uoh.kkh,Kung. Konsthögskolan,2,0,2,0,2,0,0,0,0,1,0,0
+2026-12-28,3.0.4,p.uoh.kmh,Kungl. Musikhögskolan i Stockholm,51,0,43,16,27,0,2,15,5,11,1,0
+2026-12-28,3.0.4,p.uoh.kth,Kungl. Tekniska högskolan,1091,9,951,867,84,0,117,939,18,624,211,202
+2026-12-28,3.0.4,p.uoh.liu,Linköpings universitet,745,0,579,440,126,13,264,285,131,160,17,0
+2026-12-28,3.0.4,p.uoh.lnu,Linnéuniversitetet,5419,67,2250,2057,156,37,1679,2782,800,2403,645,0
+2026-12-28,3.0.4,p.uoh.ltu,Luleå tekniska universitet,2326,1,1207,1119,88,0,834,1720,170,767,6,0
+2026-12-28,3.0.4,p.uoh.lu,Lunds universitet,2861,60,1975,1745,202,28,406,1374,432,1366,208,0
+2026-12-28,3.0.4,p.uoh.mau,Malmö universitet,1486,10,697,569,110,18,347,562,233,473,50,0
+2026-12-28,3.0.4,p.uoh.mch,Marie Cederschiöld högskola,10,0,8,0,8,0,2,5,1,0,0,0
+2026-12-28,3.0.4,p.uoh.mdu,Mälardalens universitet,1544,1,1035,956,78,1,415,760,247,473,9,0
+2026-12-28,3.0.4,p.uoh.miu,Mittuniversitetet,2002,5,855,705,104,46,1116,1022,117,621,135,0
+2026-12-28,3.0.4,p.uoh.nmi,Newmaninstitutet,160,0,82,79,3,0,114,146,61,31,0,0
+2026-12-28,3.0.4,p.uoh.oru,Örebro universitet,1295,0,1016,937,75,4,181,475,163,278,13,0
+2026-12-28,3.0.4,p.uoh.rkh,Röda Korsets Högskola,8,0,8,3,5,0,3,6,3,0,0,0
+2026-12-28,3.0.4,p.uoh.sap,Högskolan Sapu - Skandinaviens Akademi för Psykoterapiutveckling,9,0,4,0,4,0,2,9,0,0,0,0
+2026-12-28,3.0.4,p.uoh.sh,Södertörns högskola,877,14,491,354,137,0,201,187,105,196,14,0
+2026-12-28,3.0.4,p.uoh.shh,Sophiahemmet Högskola,12,0,9,1,7,1,8,8,8,0,1,0
+2026-12-28,3.0.4,p.uoh.sih,Sankt Ignatios högskola,31,0,30,26,4,0,19,17,0,31,0,0
+2026-12-28,3.0.4,p.uoh.skh,Stockholms konstnärliga högskola,99,0,64,45,19,0,24,24,0,35,10,0
+2026-12-28,3.0.4,p.uoh.slu,Sveriges lantbruksuniversitet,2497,9,921,853,66,2,249,464,76,1276,23,0
+2026-12-28,3.0.4,p.uoh.smi,Stockholms Musikpedagogiska Institut,52,0,52,40,12,0,0,40,0,0,0,0
+2026-12-28,3.0.4,p.uoh.su,Stockholms universitet,4777,0,2323,2115,208,0,1330,2364,945,1991,197,0
+2026-12-28,3.0.4,p.uoh.umu,Umeå universitet,6629,10,3122,2921,163,38,1898,2577,1051,2736,795,0
+2026-12-28,3.0.4,p.uoh.uu,Uppsala universitet,4688,13,3043,2774,199,70,767,2166,464,1769,467,0
